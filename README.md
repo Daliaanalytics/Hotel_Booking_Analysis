@@ -1,7 +1,5 @@
 # Hotel_Booking_Analysis
 
-# Hotel Booking Analysis 🏨
-
 ## Overview
 Analysis of hotel booking data using SQL Server and Power BI.
 
